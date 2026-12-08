@@ -1,0 +1,407 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>蜜柑会のホームページ ～Mikan's Room～</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #dcecf5;
+  color: #333;
+  font-family: "ＭＳ Ｐゴシック", "MS PGothic", sans-serif;
+  font-size: 14px;
+}
+
+a {
+  color: #0033cc;
+}
+
+a:visited {
+  color: #663399;
+}
+
+a:hover {
+  color: #ff6600;
+}
+
+header {
+  background: linear-gradient(#ffffff, #b9d9ed);
+  border-bottom: 3px solid #477da4;
+  padding: 22px 10px 15px;
+  text-align: center;
+}
+
+header h1 {
+  color: #164d79;
+  font-size: 30px;
+  margin: 0;
+  text-shadow: 2px 2px #fff;
+}
+
+header p {
+  color: #555;
+  margin: 8px 0 0;
+}
+
+.marquee {
+  background: #fff;
+  color: #cc0000;
+  border: 1px solid #8aaac0;
+  margin: 10px auto;
+  padding: 5px;
+  max-width: 960px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr) 180px;
+  gap: 10px;
+  max-width: 1000px;
+  margin: 10px auto;
+  padding: 0 8px;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid #8aaac0;
+  padding: 10px;
+  margin-bottom: 10px;
+  box-shadow: 2px 2px #c0d4e0;
+}
+
+.panel h3 {
+  background: #d8eafa;
+  border-bottom: 1px solid #83a9c5;
+  color: #164d79;
+  font-size: 15px;
+  margin: -10px -10px 10px;
+  padding: 6px;
+}
+
+nav a {
+  display: block;
+  border-bottom: 1px dotted #aaa;
+  padding: 6px 2px;
+  text-decoration: none;
+}
+
+nav a:before {
+  content: "★ ";
+  color: #e59b27;
+}
+
+main {
+  min-width: 0;
+}
+
+.welcome {
+  text-align: center;
+  padding: 18px 8px;
+}
+
+.welcome h2 {
+  color: #164d79;
+  font-size: 22px;
+}
+
+.update {
+  font-size: 12px;
+  color: #666;
+}
+
+.counter {
+  background: #111;
+  color: #00ff66;
+  border: 3px inset #888;
+  padding: 9px 4px;
+  text-align: center;
+  font-family: monospace;
+  font-size: 24px;
+  letter-spacing: 3px;
+  margin: 8px 0;
+  min-height: 48px;
+}
+
+.counter-label {
+  text-align: center;
+  font-size: 12px;
+}
+
+.profile {
+  text-align: center;
+  line-height: 1.8;
+}
+
+.profile-icon {
+  display: inline-block;
+  background: #fff1d5;
+  border: 2px solid #dca64c;
+  border-radius: 50%;
+  font-size: 36px;
+  width: 65px;
+  height: 65px;
+  line-height: 61px;
+}
+
+hr {
+  border: 0;
+  border-top: 1px dotted #aaa;
+  margin: 15px 0;
+}
+
+footer {
+  max-width: 980px;
+  margin: 15px auto;
+  padding: 15px;
+  text-align: center;
+  color: #555;
+  font-size: 12px;
+  background: #edf6fb;
+  border-top: 2px solid #8aaac0;
+}
+
+.small {
+  font-size: 11px;
+  color: #777;
+}
+
+@media (max-width: 700px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  header h1 {
+    font-size: 24px;
+  }
+
+  .side-left {
+    order: 1;
+  }
+
+  main {
+    order: 0;
+  }
+
+  .side-right {
+    order: 2;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>蜜柑会のホームページ</h1>
+  <p>～ Mikan's Room ～</p>
+  <p class="small">since 2026 / Welcome to my homepage!</p>
+</header>
+
+<div class="marquee">
+  <marquee scrollamount="4">
+    ようこそ蜜柑会公式サイトへ！ ごゆっくりどうぞ。相互リンク募集中！
+  </marquee>
+</div>
+
+<div class="layout">
+
+  <aside class="side-left">
+
+    <section class="panel">
+      <h3>MENU</h3>
+      <nav>
+        <a href="#top">トップページ</a>
+        <a href="#about">蜜柑会について</a>
+        <a href="#business">活動内容</a>
+        <a href="#history">更新履歴</a>
+        <a href="#links">リンク集</a>
+      </nav>
+    </section>
+
+    <section class="panel">
+      <h3>プロフィール</h3>
+      <div class="profile">
+        <div class="profile-icon">蜜</div>
+        <p><b>蜜柑会</b></p>
+        <p>個人プロジェクト</p>
+        <p class="small">鉄道・Web制作など</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h3>お知らせ</h3>
+      <p>サイト開設しました！</p>
+      <p class="small">随時更新予定です。</p>
+    </section>
+
+  </aside>
+
+  <main id="top">
+
+    <section class="panel welcome">
+      <h2>★ ようこそ！ ★</h2>
+      <p>
+        蜜柑会のホームページへ<br>
+        お越しいただきありがとうございます。
+      </p>
+      <hr>
+      <p>
+        このサイトでは、蜜柑会の活動や制作物などを
+        紹介しています。
+      </p>
+      <p class="update">
+        最終更新日：2026年12月8日
+      </p>
+    </section>
+
+    <section class="panel" id="about">
+      <h3>蜜柑会について</h3>
+      <p>
+        蜜柑会は、個人でさまざまな企画・制作に
+        取り組むプロジェクトです。
+      </p>
+      <p>
+        鉄道関連のWebアプリや、その他の
+        インターネット上の企画などを制作しています。
+      </p>
+    </section>
+
+    <section class="panel" id="business">
+      <h3>活動内容</h3>
+      <ul>
+        <li>鉄道関連Webアプリの制作</li>
+        <li>Webサイトの企画・運営</li>
+        <li>創作・コンテンツ制作</li>
+        <li>その他いろいろ</li>
+      </ul>
+      <p class="small">
+        ※各企画の内容は変更・追加される場合があります。
+      </p>
+    </section>
+
+    <section class="panel" id="history">
+      <h3>更新履歴</h3>
+      <p>2026/12/08　ホームページ公開準備</p>
+      <p>2026/12/07　サイト制作開始</p>
+      <p class="small">過去の更新履歴は随時追加します。</p>
+    </section>
+
+    <section class="panel" id="links">
+      <h3>リンク集</h3>
+      <p><a href="https://github.com/mikan-1738">
+        GitHub
+      </a></p>
+      <p class="small">
+        ※リンク先は蜜柑会の関連ページです。
+      </p>
+    </section>
+
+  </main>
+
+  <aside class="side-right">
+
+    <section class="panel">
+      <h3>アクセスカウンター</h3>
+      <p class="counter-label">あなたは</p>
+
+      <div class="counter" id="counter">
+        読込中
+      </div>
+
+      <p class="counter-label">人目のお客様です！</p>
+      <p class="small" style="text-align:center">
+        Since 2026
+      </p>
+    </section>
+
+    <section class="panel">
+      <h3>管理人より</h3>
+      <p>
+        ご訪問ありがとうございます。
+        まだまだ制作途中ですが、
+        よろしくお願いします。
+      </p>
+    </section>
+
+    <section class="panel">
+      <h3>推奨環境</h3>
+      <p>
+        JavaScript：ON<br>
+        画面幅：特に指定なし
+      </p>
+      <p class="small">
+        古いブラウザでは表示が崩れる場合があります。
+      </p>
+    </section>
+
+  </aside>
+
+</div>
+
+<footer>
+  <p>Copyright © 2026 蜜柑会 All Rights Reserved.</p>
+  <p>このサイトは個人によって制作・運営されています。</p>
+  <p class="small">無断転載はご遠慮ください。</p>
+</footer>
+
+<!-- GoatCounterアクセス解析 -->
+<script
+  data-goatcounter="https://YOURCODE.goatcounter.com/count"
+  async
+  src="https://gc.zgo.at/count.js">
+</script>
+
+<!-- アクセスカウンター表示 -->
+<script>
+(function () {
+  const counter = document.getElementById("counter");
+
+  const timer = setInterval(function () {
+    if (
+      window.goatcounter &&
+      window.goatcounter.visit_count
+    ) {
+      clearInterval(timer);
+
+      window.goatcounter.visit_count({
+        append: "#counter",
+        path: "TOTAL",
+        no_branding: true,
+        style: `
+          div {
+            background: #111;
+            color: #00ff66;
+            border: 0;
+            font-family: monospace;
+            font-size: 24px;
+            letter-spacing: 3px;
+            text-align: center;
+            padding: 0;
+            margin: 0;
+            width: 100%;
+          }
+        `
+      });
+    }
+  }, 100);
+
+  setTimeout(function () {
+    clearInterval(timer);
+    if (counter.textContent === "読込中") {
+      counter.textContent = "----";
+    }
+  }, 10000);
+})();
+</script>
+
+</body>
+</html>
